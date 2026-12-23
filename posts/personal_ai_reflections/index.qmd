@@ -1,0 +1,46 @@
+---
+title: "Reflections on AI, Work, and Life"
+description: ""
+date: '2026-12-23'
+categories: [Personal, AI]
+image: 
+draft: true
+toc: true
+---
+
+## The end of the human data scientist
+
+Less than a hundred years ago, computer was a job title that referred to a [human being who did mathematical computations](https://www.nasa.gov/centers-and-facilities/jpl/when-computers-were-human/). That job no longer exists, because the machines we literally refer to as computers are much, much better at. I believe data science will go the same way. Possibly as soon as 2027, almost certainly by 2030. 
+
+I genuinely enjoy being a data scientist and so even apart from questions of money and social status, there is something simply sad about seeing your profession disappear. It was more than a job to me - I did enough data science at work that I was an infrequent blogger, but I enjoyed it enough that I sometimes did it in my free time. I honestly never intended for it to be a career. I picked up the relevant skills because I was curious and then somewhat accidentally found myself employed full time in data science. Trying to use data to understand the world better is simply part of who I am, as a curious person. It was also a spectacular job to have over the last decade. 
+
+I was wrong about how quickly AI would progress in 2026. It seems to be accelerating rather than plateauing. At the beginning of 2026, I thought that language would be insufficient for broader intelligence, and that to get an AI agent to the point of doing a full job, and not only a few tasks from a job, would require an additional breakthrough in artificial intelligence outside of the LLM framework. Perhaps something like world models. I appear to have been wrong. 
+
+Currently, human data scientists do still add value to the process of data science. While LLMs have mastered mathematics and programming, they still sometimes struggle with business logic, communication, initiative, and the general skill of pulling all of this together into a single job or role. We are in an era where human data scientist + AI agent data scientist can perform much better together than they can alone. There was a similar era for chess - when combined human + chess engine teams were better than either alone. That did not last indefinitely though and I expect that one day in the surprisingly near future we will find that AI agent data scientists are simply better at doing data science than even the best humans. 
+
+
+
+
+## New Jobs
+
+People who worked as computers often did become programmers, engineers, and data scientists (though the term 'data science' was not around back then, they worked on what we would consider to be data science problems today). Perhaps today's data scientists will similarly find new professional roles? 
+
+
+There are still many things that can be improved about the human condition, but it's unclear if those things can be effectively addressed by other humans. 
+
+I will stay as a data scientist for as long as I can. 
+
+## pDoom, pZoo, pMuddle 
+
+AI, of course, has bigger implications for humanity than my personal life. 
+
+pDoom variants
+
+1. AI is misaligned and takes over (misaligned does not mean actively hostile)
+2. Humans use AI destructively
+
+## What happens now?
+
+Human beings doing many things for intrinsic reasons even when machines are better than them. No human can outrun a car, but people still run and they still gather together for running clubs and 5ks. In the mental realm, chess is still played even though computers are better at it. 
+
+Chess, bringing forklifts, 

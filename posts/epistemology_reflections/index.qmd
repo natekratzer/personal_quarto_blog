@@ -26,17 +26,19 @@ Issues of interpretation and religious pluralism make this difficult to unite a 
 
 ## Social Authority
 
-This is believing something is true because someone in a position of authority told you it is true. 
+This is believing something is true because someone in a position of authority told you it is true. Different social authorities may say very different things, a person who takes something to be true because Donald Trump said it will have very different believes than someone who takes something to be true because Joe Biden said it. Different choices of news outlets and trusted authorities will affect the content of the beliefs, but not the underlying way in which they are known. 
 
-- Includes trusted media, which may differ. People subscribing to social authority may still have wildly different beliefs
-
+An alternative and more diffuse version of this is knowing something because "everyone is saying" - an appeal to the authority of a group. Here, 'everyone' refers to some set of people that are trusted, not a representative sample or a scientific poll. It's believing something because it has been seen repeatedly on social media, for example. 
 
 ## Lived Experience
 
+Individual lived experience has been explicitly cited as a source of knowledge with increasing frequency over the past few decades, with the frequency of the use of the term 'lived experinece' in books a little more than doubling each decade since 1960, resulting in 'lived experience' being over 100x more used in 2020 than it was in 1960. 
+
 - Expert in own lived experience, but this is very narrow expertise. 
 - Doesn't generalize
-- It is certainly true that it is painful to have your experiences dismissed and I think it's also true that socially we have been and still are too likely to be dismissive. That said, there are valid limits to how much we can learn from lived experience. If a cancer patient got better by eating nothing but skittles that's great news for them, but does not mean that skittles cures cancer. 
-- We don't let people be the own ultimate arbiters of how they have been affected by something. If someone is the victim of a crime they don't get to set the punishment or restitution. Their testimony is important and is weighed by a jury of people who are impartial. 
+- It is certainly true that it is painful to have your experiences dismissed and I think it's also true that socially we have been and still are too likely to be dismissive. 
+- That said, there are valid limits to how much we can learn from lived experience. Anti-vax movement, people who think white people are discriminated against
+- We don't let people be the own ultimate arbiters of how they have been affected by something. If someone is the victim of a crime they don't get to set the punishment or restitution. Their testimony is important and is weighed by a jury of people who are impartial. This is because we think impartiality is an important counter-balance to subjective experiences. 
 
 ## Science
 
