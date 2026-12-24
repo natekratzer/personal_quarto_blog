@@ -16,31 +16,52 @@ I genuinely enjoy being a data scientist and so even apart from questions of mon
 
 I was wrong about how quickly AI would progress in 2026. It seems to be accelerating rather than plateauing. At the beginning of 2026, I thought that language would be insufficient for broader intelligence, and that to get an AI agent to the point of doing a full job, and not only a few tasks from a job, would require an additional breakthrough in artificial intelligence outside of the LLM framework. Perhaps something like world models. I appear to have been wrong. 
 
-Currently, human data scientists do still add value to the process of data science. While LLMs have mastered mathematics and programming, they still sometimes struggle with business logic, communication, initiative, and the general skill of pulling all of this together into a single job or role. We are in an era where human data scientist + AI agent data scientist can perform much better together than they can alone. There was a similar era for chess - when combined human + chess engine teams were better than either alone. That did not last indefinitely though and I expect that one day in the surprisingly near future we will find that AI agent data scientists are simply better at doing data science than even the best humans. 
+Currently, human data scientists do still add value to the process of data science. While LLMs have mastered mathematics and programming, they still sometimes struggle with business logic, communication, initiative, and the general skill of pulling all of this together into a single job or role. We are in an era where human data scientist + AI agent data scientist can perform much better together than they can alone. There was a similar era for chess - when combined human + chess engine teams were better than either alone. That era ended and I expect that one day in the surprisingly near future we will find that AI agent data scientists are simply better at doing data science than even the best humans. 
 
+## Will there be new jobs?
 
+People who worked as computers often did become programmers, engineers, and data scientists (the term 'data science' was not around back then, but they worked on data science problems). Perhaps today's data scientists will similarly find new professional roles? Historically, humans have invented lots of things to do that turn into jobs - most of today's jobs didn't exist for most human history. For that matter, employment as currently understood didn't really exist for most of human history. 
 
+I think, though am not certain, that AI changes that. Past technological improvements have always left humans, as a species, with a clear niche. But even if I'm wrong, it really was the case that the luddites were harmed by the advances in textile machinery they were protesting. Generations later, human beings adapted and living standards improved. But it was bad for the people living through it.
 
-## New Jobs
+As someone whose employment niche is thinking about things and then communicating about them with other people, primarily through computers - AI is likely the end of that entire area of employment. I will stay as a data scientist for as long as I can, and I won't claim to know how soon it will end. I was very wrong about how quickly AI would progress in 2026, and it's possible I'll be wrong in the opposite direction in the future. But while holding onto my profession, I am also considering what happens after the job goes away - more on that at the end of the post. 
 
-People who worked as computers often did become programmers, engineers, and data scientists (though the term 'data science' was not around back then, they worked on what we would consider to be data science problems today). Perhaps today's data scientists will similarly find new professional roles? 
+## The Big Picture: pDoom, pZoo, and other possiblities for humanity
 
+AI, of course, has bigger implications for humanity than my personal life. In online discussions some of the main ones are shortened to pDoom (the probablity that AI causes humans to be doomed) and pZoo (the probability AI takes over and treats us like pets). I've described four scenarios and given some very rough estimates for how likely I think each one is. This post is mostly a personal essay, but an overview of how I see the situation and what I think may happen in the future sets the stage for how I plan to live in the AI era. 
 
-There are still many things that can be improved about the human condition, but it's unclear if those things can be effectively addressed by other humans. 
+### pDoom (10%)
 
-I will stay as a data scientist for as long as I can. 
+I consider a 10% chance of doom to be pretty alarming and something worth working against. So while this isn't the most likely scenario, it is one worth acting on. I've signed onto and support the [pacing the frontier letter](https://www.pacingthefrontier.com) that came out in July, and the progress since then has only increased my concern. It doesn't seem long ago, but July was before AI started solving well known open problems in mathematics. 
 
-## pDoom, pZoo, pMuddle 
+There are two main versions of AI doom, and I think the wrong one gets most of the attention. It's possible that AI is misaligned and that it accidentally wipes out humanity as a side effect of trying to do some other task. AI doesn't have to be malicious in this scenario, it just has to relentlessly optimize some goal in a way that destroys human beings as a side effect. I don't view this as very likely, but it also only takes one AI system going wrong one time for it to happen.
 
-AI, of course, has bigger implications for humanity than my personal life. 
+I'm more concerned about doom as a result of malicious humans using AI. In much the same way that I worry about nuclear war I worry that sufficiently advanced AI may wind up more accessible than nuclear materials and refinement. While building nuclear weapons tends to require actors on the scale of nations, an AI system might be used to devastating effect by smaller terrorist groups or even a lone individual. If a human who is not in their right mind has access to powerful enough AI, it is not impossible that we see something akin to a murder suicide event using biological weapons, with damage from the AI engineered biological weapon potentially severe enough to end civilization. 
 
-pDoom variants
+Again, I don't think these are the most likely scenarios. But I do think they're worth taking seriously and trying to mitigate. And one reason I don't think they're the most likely scenario is precisely because there are people taking them seriously and trying to mitigate them right now. The major AI labs currently have teams that try to make sure their AI agents will not take people through the process of making biological weapons. 
 
-1. AI is misaligned and takes over (misaligned does not mean actively hostile)
-2. Humans use AI destructively
+### pZoo (10%)
+
+As AI becomes smarter than us it slowly organizes more of our lives. I think this would be a pretty gradual and voluntary transition with AI first acting as an assistant and managing our calendars and helping us with workout plans - things that already happen today. As this progresses, AI starts running human groups as well. What makes AI gradually taking over this level of control pZoo instead of pDoom is that no misalignment happens and the AI just tells us how to spend our days to be happy and healthy. It helps us work out, eat healthy, and socialize. There's probably a degree of freedom and choice given to us but over time we become fully dependent on the AI to manage things and in effect the AI controls us. 
+
+### pMuddle (70%)
+
+One of my favorite papers I read in grad school was titled [The Science of Muddling Through](https://www.jstor.org/stable/973677). The paper is from 1959 and is about incremental decision making and not AI, but 'muddling' is just such an apt description for how humanity seems to deal with most problems that I've borrowed it as my one word description of what I think the most likely scenario is. 
+
+Some things get better, some things get worse, but human beings mostly go on as before. This can include some pretty devastating economic changes, but changes that have precedent. Data scientists and knowledge workers in general may be devastated in the ways that rust belt cities and manufacturing were devastated in the past. Deaths of despair and poverty may go up. Or maybe we get better social safety nets but knowledge workers still suffer a loss of meaning and social connection even if they avoid poverty and starvation. 
+
+AI may lead to real improvements in science and health care, even while upending the economy and social relationships. The muddle through scenario is neither inherently good nor bad and has a lot of range along a lot of dimensions. It is simply saying that we are not doomed, we do not fully give over control to the AI systems, and we do not have a major revolution that reshapes human society. 
+
+### pRevolution (10%)
+
+Whether this is a good or bad outcome depends on what happens after the revolution. 
+
+[Jack Clark, co-founder of Anthropic, wrote](https://x.com/jackclarkSF/status/1555992785768984576)
+
+> People don't take guillotines seriously. Historically, when a tiny group gains a huge amount of power and makes life-altering decisions for a vast number of people, the minority gets actually, for real, killed. People feel like this can't happen anymore.
 
 ## What happens now?
 
 Human beings doing many things for intrinsic reasons even when machines are better than them. No human can outrun a car, but people still run and they still gather together for running clubs and 5ks. In the mental realm, chess is still played even though computers are better at it. 
 
-Chess, bringing forklifts, 
+Gyms and clubs for mental well-being. 
