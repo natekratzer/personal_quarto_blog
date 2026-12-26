@@ -3,7 +3,7 @@ title: "Reflections on AI, Work, and Life"
 description: ""
 date: '2026-12-23'
 categories: [Personal, AI]
-image: 
+image: ""
 draft: true
 toc: true
 ---
@@ -24,7 +24,7 @@ People who worked as computers often did become programmers, engineers, and data
 
 I think, though am not certain, that AI changes that. Past technological improvements have always left humans, as a species, with a clear niche. But even if I'm wrong, it really was the case that the luddites were harmed by the advances in textile machinery they were protesting. Generations later, human beings adapted and living standards improved. But it was bad for the people living through it.
 
-As someone whose employment niche is thinking about things and then communicating about them with other people, primarily through computers - AI is likely the end of that entire area of employment. I will stay as a data scientist for as long as I can, and I won't claim to know how soon it will end. I was very wrong about how quickly AI would progress in 2026, and it's possible I'll be wrong in the opposite direction in the future. But while holding onto my profession, I am also considering what happens after the job goes away - more on that at the end of the post. 
+As someone whose employment niche is thinking about things and then communicating about them with other people, primarily through computers - AI is likely the end of that entire area of employment. I will stay as a data scientist for as long as I can, and I won't claim to know how soon it will end. I was very wrong about how quickly AI would progress in 2026, and it's possible I'll be wrong in the opposite direction in the future. But I plan to stay a data scientiest for as long as possible, I am also considering what happens after the job goes away - more on that at the end of the post. 
 
 ## The Big Picture: pDoom, pZoo, and other possiblities for humanity
 
@@ -36,13 +36,13 @@ I consider a 10% chance of doom to be pretty alarming and something worth workin
 
 There are two main versions of AI doom, and I think the wrong one gets most of the attention. It's possible that AI is misaligned and that it accidentally wipes out humanity as a side effect of trying to do some other task. AI doesn't have to be malicious in this scenario, it just has to relentlessly optimize some goal in a way that destroys human beings as a side effect. I don't view this as very likely, but it also only takes one AI system going wrong one time for it to happen.
 
-I'm more concerned about doom as a result of malicious humans using AI. In much the same way that I worry about nuclear war I worry that sufficiently advanced AI may wind up more accessible than nuclear materials and refinement. While building nuclear weapons tends to require actors on the scale of nations, an AI system might be used to devastating effect by smaller terrorist groups or even a lone individual. If a human who is not in their right mind has access to powerful enough AI, it is not impossible that we see something akin to a murder suicide event using biological weapons, with damage from the AI engineered biological weapon potentially severe enough to end civilization. 
+I'm more concerned about doom as a result of malicious humans using AI. In much the same way that I worry about nuclear war being initiatied by humans, I worry that sufficiently advanced AI could wind up just as deadly while also being more accessible than nuclear materials and refinement. Building nuclear weapons tends to require actors on the scale of nations, but an AI system might be used to devastating effect by smaller terrorist groups or even a lone individual. If a human who is not in their right mind has access to powerful enough AI, it is not impossible that we see something akin to a murder suicide event using biological weapons, with damage from the AI engineered biological weapon potentially severe enough to end civilization. 
 
-Again, I don't think these are the most likely scenarios. But I do think they're worth taking seriously and trying to mitigate. And one reason I don't think they're the most likely scenario is precisely because there are people taking them seriously and trying to mitigate them right now. The major AI labs currently have teams that try to make sure their AI agents will not take people through the process of making biological weapons. 
+Again, I don't think these are the most likely scenarios. But I do think they're worth taking seriously and trying to mitigate. And one reason I don't think they're the most likely scenario is precisely because there are people taking them seriously and trying to mitigate them right now. The major AI labs currently have teams that try to make sure their AI agents will not take people through the process of making biological weapons, as well as addressing other safety and misuse concerns.  
 
 ### pZoo (10%)
 
-As AI becomes smarter than us it slowly organizes more of our lives. I think this would be a pretty gradual and voluntary transition with AI first acting as an assistant and managing our calendars and helping us with workout plans - things that already happen today. As this progresses, AI starts running human groups as well. What makes AI gradually taking over this level of control pZoo instead of pDoom is that no misalignment happens and the AI just tells us how to spend our days to be happy and healthy. It helps us work out, eat healthy, and socialize. There's probably a degree of freedom and choice given to us but over time we become fully dependent on the AI to manage things and in effect the AI controls us. 
+As AI becomes smarter than us it slowly organizes more of our lives. I think this would be a pretty gradual and voluntary transition with AI first acting as an assistant and managing our calendars or helping us with workout plans - things that are already starting to happen today. As this progresses, eventually we wake up and ask the AI what to do. Then instead of solely invididuals asking AI to plan our days we also start asking AI to plan our societies and our interpersonal interactions. Eventually, AI is running everything and making choices we don't fully understand. What makes AI gradually taking over this level of control pZoo instead of pDoom is that no misalignment happens and the AI just tells us how to spend our days to be happy and healthy. It helps us work out, eat healthy, and socialize. 
 
 ### pMuddle (70%)
 
@@ -54,14 +54,27 @@ AI may lead to real improvements in science and health care, even while upending
 
 ### pRevolution (10%)
 
-Whether this is a good or bad outcome depends on what happens after the revolution. 
-
-[Jack Clark, co-founder of Anthropic, wrote](https://x.com/jackclarkSF/status/1555992785768984576)
+Whether this is a good or bad outcome depends on the manner of the revolution. Overthrowing a bad system is not the same thing as building a better one. It's possible a better one emerges, but not guaranteed. Maybe AI eliminates the need for most work and humans adapt to lives of social leasure and shared prosperity. Or AI eliminates the need for most work and mass emiseration and inequality ensues, with a few people holding all of the resources and power that are needed to survive. That said, hopefully, if nothing else, the fact that the people who own AI know that this is a possiblity may lead to sharing power and resources - not out of the charity - but simply to forestall a violent revolution. [Jack Clark, co-founder of Anthropic, wrote](https://x.com/jackclarkSF/status/1555992785768984576)
 
 > People don't take guillotines seriously. Historically, when a tiny group gains a huge amount of power and makes life-altering decisions for a vast number of people, the minority gets actually, for real, killed. People feel like this can't happen anymore.
 
 ## What happens now?
 
-Human beings doing many things for intrinsic reasons even when machines are better than them. No human can outrun a car, but people still run and they still gather together for running clubs and 5ks. In the mental realm, chess is still played even though computers are better at it. 
+One nice thing about blogging for a nearly non-existent audience is that it's a reminder that some tasks are done for intrinsic reasons only. It's possible - even likely - that an AI could have written a post that is better. But the point of writing this was as much about me doing the writing and thinking through things while writing them down as it was about a potential audience. 
 
-Gyms and clubs for mental well-being. 
+In a similar manner, while a forklift can lift weights better than any human, you still wouldn't take a forklift to the gym to lift weights for you. I think we will need to start to think about mental exercise in much the same way we think about physical exercise. It's something we do because it's part of being human and integral to human wellbeing. Even in a world where machine's can do it better. AI already plays wordle better than you do and that doesn't seem to stop anyone from enjoying it! 
+
+A nice thing about having accidentally become a data scientist is that the time spent learning these skills is not wasted even if they are not longer useful in the labor market. It is, of course, unfortunate for me that I likely will no longer be able to get paid to do something I enjoy, but I can still do data science, even in a world where AI agents are the only ones that will actually be employed by companies to do data science. 
+
+There are a few careers I'm considering as possiblities when corporate data scientist is no longer a human job. 
+
+1. High School Math Teacher
+2. Something in Public Policy
+3. AI safety and auditing 
+
+### High School Math Teacher 
+
+
+
+ 
+

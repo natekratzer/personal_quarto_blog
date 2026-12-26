@@ -1,8 +1,10 @@
 ---
-title: ""
+title: "Opinio&#8203;***Nate***d Views on Policy, Politics, and Philosophy"
 listing:
   contents: posts
-  type: default
+  type: grid
+  grid-columns: 3
+  image-height: 200px
   sort: "date desc"
   feed:
     type: partial  

@@ -3,7 +3,7 @@ title: "But how do you know?"
 description: "Reflections on Social Epistemology"
 date: '2026-02-11'
 categories: [Philosophy, Epistemology]
-image: 
+image: ""
 draft: true
 toc: true
 ---
