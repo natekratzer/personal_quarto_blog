@@ -1,10 +1,10 @@
 ---
-title: "Reflections on AI, Work, and Life"
-description: ""
-date: '2026-12-23'
+title: "The End of the Human Data Scientist"
+description: "Some Personal Reflections on AI, Work, and Life"
+date: '2026-12-28'
 categories: [Personal, AI]
-image: ""
-draft: true
+image: "avatar.png"
+draft: false
 toc: true
 ---
 
@@ -24,7 +24,7 @@ People who worked as computers often did become programmers, engineers, and data
 
 I think, though am not certain, that AI changes that. Past technological improvements have always left humans, as a species, with a clear niche. But even if I'm wrong, it really was the case that the luddites were harmed by the advances in textile machinery they were protesting. Generations later, human beings adapted and living standards improved. But it was bad for the people living through it.
 
-As someone whose employment niche is thinking about things and then communicating about them with other people, primarily through computers - AI is likely the end of that entire area of employment. I will stay as a data scientist for as long as I can, and I won't claim to know how soon it will end. I was very wrong about how quickly AI would progress in 2026, and it's possible I'll be wrong in the opposite direction in the future. But I plan to stay a data scientiest for as long as possible, I am also considering what happens after the job goes away - more on that at the end of the post. 
+As someone whose employment niche is thinking about things and then communicating about them with other people, primarily through computers - AI is likely the end of that entire area of employment. I will stay as a data scientist for as long as I can, and I won't claim to know how soon it will end. I was very wrong about how quickly AI would progress in 2026, and it's possible I'll be wrong in the opposite direction in the future. While I plan to stay a data scientiest for as long as possible, I am also considering what happens after the job goes away - more on that at the end of the post. 
 
 ## The Big Picture: pDoom, pZoo, and other possiblities for humanity
 
@@ -58,13 +58,15 @@ Whether this is a good or bad outcome depends on the manner of the revolution. O
 
 > People don't take guillotines seriously. Historically, when a tiny group gains a huge amount of power and makes life-altering decisions for a vast number of people, the minority gets actually, for real, killed. People feel like this can't happen anymore.
 
+To be clear, I view violent revolution as a bad thing and do not think it will lead to good long-term outcomes. Peaceful protest leading to radical changes is likely a good response, though that still depends on what changes are being made.
+
 ## What happens now?
 
 One nice thing about blogging for a nearly non-existent audience is that it's a reminder that some tasks are done for intrinsic reasons only. It's possible - even likely - that an AI could have written a post that is better. But the point of writing this was as much about me doing the writing and thinking through things while writing them down as it was about a potential audience. 
 
-In a similar manner, while a forklift can lift weights better than any human, you still wouldn't take a forklift to the gym to lift weights for you. I think we will need to start to think about mental exercise in much the same way we think about physical exercise. It's something we do because it's part of being human and integral to human wellbeing. Even in a world where machine's can do it better. AI already plays wordle better than you do and that doesn't seem to stop anyone from enjoying it! 
+In a similar manner, while a forklift can lift weights better than any human, you still wouldn't take a forklift to the gym to lift weights for you. I think we will need to start to think about mental exercise in much the same way we think about physical exercise. It's something we do because it's part of being human and integral to human wellbeing. This remains true even in a world where machines can do mental activities better than humans can. AI already plays wordle better than we do and that doesn't seem to stop anyone from enjoying it! 
 
-A nice thing about having accidentally become a data scientist is that the time spent learning these skills is not wasted even if they are not longer useful in the labor market. It is, of course, unfortunate for me that I likely will no longer be able to get paid to do something I enjoy, but I can still do data science, even in a world where AI agents are the only ones that will actually be employed by companies to do data science. 
+A nice thing about having accidentally become a data scientist is that the time spent learning these skills is not wasted even if they are not longer useful in the labor market. It is, of course, unfortunate for me that I likely will no longer be able to get paid to do something I enjoy. But I can still do data science, even in a world where AI agents are the only ones that will actually be employed by companies to do data science. 
 
 There are a few careers I'm considering as possiblities when corporate data scientist is no longer a human job. 
 
@@ -74,11 +76,11 @@ There are a few careers I'm considering as possiblities when corporate data scie
 
 ### High School Math Teacher 
 
-I've always enjoyed teaching and I think fully AI teaching will fail for the same reason massively open online courses (MOOCs) failed when they first came out. Particularly at the high school level I think human presence and structure will remain important. This means math teacher will be one of a few remaining jobs where intelligence and enjoyment of math style problems matters a lot that is not replaced by AI. Kentucky has some emergency certification paths to teaching that I should qualify for based on professional experience. It's a huge pay cut, but I think I'd enjoy the work and I expect it to continue to exist as a job.
+I've always enjoyed teaching and I think fully AI teaching will fail for the same reason massively open online courses (MOOCs) failed when they first came out. I think human presence and structure will remain important. This means that after AI exceeds human data science capabilities, math teacher will be one of a few remaining jobs where intelligence and enjoyment of math style problems matters a lot. Kentucky has some emergency certification paths to teaching that I should qualify for based on professional experience. It's a huge pay cut, but I think I'd enjoy the work and I expect it to continue to exist as a job.
 
 ### Something in Public Policy
 
-This is more tenuous, but I think we will still want policy decisions to be made by humans. Most policy research is likely conducted by AI. Since I've always been on the research side it's unclear how I'd work in that new reality. But I studied public policy, I'm very interested in how policies will help us adapt to the rapid technological shift that is AI. If jobs exist in this area that I could possibly pursue it's something I'd consider.
+This is more tenuous, but I think we will still want policy decisions to be made by humans. Most policy research is likely conducted by AI. Since I've always been on the research side it's unclear how I'd work in that new reality. But I studied public policy, and I'm very interested in how policies will help us adapt to the rapid technological shift that is AI. If jobs exist in this area that I could possibly pursue it's something I'd consider.
 
 ### AI Safety and Auditing
 
