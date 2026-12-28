@@ -2,7 +2,7 @@ project:
   type: website
 
 website:
-  title: "Policy, Politics, and Data"
+  title: "Opinio&#8203;***Nate***d"
   site-url: https://www.natekratzer.com/
   description: "A personal blog about policy, politics, and data"
   google-analytics: G-9PPZMMCZD8
@@ -20,7 +20,7 @@ website:
 
 format:
   html:
-    theme: litera
+    theme: cerulean
     css: styles.css
 comments: 
   hypothesis: 
